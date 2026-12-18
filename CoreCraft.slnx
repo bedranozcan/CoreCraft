@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CoreCraft.Cli/CoreCraft.Cli.csproj" />
+  <Project Path="CoreCraft.Core/CoreCraft.Core.csproj" />
+  <Project Path="CoreCraft.Infrastructure/CoreCraft.Infrastructure.csproj" />
+  <Project Path="CoreCraft.TemplateEngine/CoreCraft.TemplateEngine.csproj" />
+  <Project Path="CoreCraft.Tests/CoreCraft.Tests.csproj" />
+</Solution>
